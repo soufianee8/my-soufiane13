@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>بطاقة الحب</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@700&display=swap');
+        body {
+            font-family: 'Cairo', Tahoma, Arial, sans-serif;
+            background: linear-gradient(120deg, #c7eafc 0%, #fdf5e6 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 0;
+            margin: 0;
+        }
+        .card {
+            background: #fff;
+            border-radius: 28px;
+            box-shadow: 0 8px 32px rgba(44,82,150,0.16);
+            padding: 34px 22px 32px 22px;
+            text-align: center;
+            max-width: 340px;
+        }
+        .by-soufiane {
+            font-size: 2.1em;
+            font-weight: bold;
+            background: linear-gradient(90deg, #28a7fa 15%, #e737c5 50%, #ffaf34 88%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            letter-spacing: 2px;
+            margin-bottom: 33px;
+            margin-top: 0;
+        }
+        .image-frame {
+            margin: 0 auto 26px auto;
+            padding: 11px;
+            border-radius: 18px;
+            border: 3px solid #e737c5;
+            box-shadow: 0 3px 12px rgba(160,44,194,0.10);
+            display: inline-block;
+            transition: box-shadow 0.2s;
+        }
+        .image-frame:hover {
+            box-shadow: 0 6px 24px rgba(255,175,52,0.19), 0 1.5px 6px rgba(160,44,194,0.17);
+        }
+        .image-frame img {
+            width: 215px;
+            max-width: 90vw;
+            border-radius: 14px;
+            box-shadow: 0 2px 8px rgba(44,82,150,0.12);
+            display: block;
+        }
+        .open-img-link {
+            margin-top: 8px;
+            display: block;
+            color: #28a7fa;
+            font-weight: bold;
+            text-decoration: none;
+            border-bottom: 2px solid #28a7fa;
+            transition: color 0.2s, border-bottom 0.2s;
+        }
+        .open-img-link:hover {
+            color: #e737c5;
+            border-bottom: 2px solid #e737c5;
+        }
+        /* Marquee animated banner */
+        .marquee-banner {
+            width: 100%;
+            overflow: hidden;
+            margin: 18px 0 14px 0;
+        }
+        .marquee-text {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: 1.5em;
+            font-weight: bold;
+            color: #fff;
+            padding: 8px 0px;
+            background: linear-gradient(90deg,#fa28a7 15%, #28a7fa 70%);
+            border-radius: 7px;
+            animation: marquee 11s linear infinite;
+            box-shadow: 0 2px 12px rgba(234,67,119,0.11);
+            margin-bottom: 0;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-120%);}
+        }
+        .audio-caption {
+            font-size: 1.12em;
+            color: #2b3ac9;
+            font-weight: bold;
+            margin-top: 4px;
+            margin-bottom: 11px;
+        }
+        .audio-frame {
+            border: 2px solid #28a7fa;
+            background: linear-gradient(93deg, #e0f0ff 10%, #dbe8ff 95%);
+            border-radius: 16px;
+            padding: 15px 14px 14px 14px;
+            max-width: 270px;
+            margin: 0 auto 0 auto;
+            box-shadow: 0 4px 11px rgba(44,160,234,0.14);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .audio-frame audio {
+            width: 100%;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="by-soufiane">by soufiane</div>
+        <div class="image-frame">
+            <a href="https://www.dropbox.com/scl/fi/dshuqo5i4i2xuyzs5dfbo/IMG_20251121_210955_819.jpg?rlkey=59cgh70zhsgsfe6ao1e48m0ds&st=4bkubclk&dl=0" target="_blank" title="فتح الصورة">
+                <img src="https://www.dropbox.com/scl/fi/dshuqo5i4i2xuyzs5dfbo/IMG_20251121_210955_819.jpg?raw=1&rlkey=59cgh70zhsgsfe6ao1e48m0ds&st=4bkubclk" alt="lovely image">
+            </a>
+        </div>
+        <a class="open-img-link" href="https://www.dropbox.com/scl/fi/dshuqo5i4i2xuyzs5dfbo/IMG_20251121_210955_819.jpg?rlkey=59cgh70zhsgsfe6ao1e48m0ds&st=4bkubclk&dl=0" target="_blank">فتح الصورة في صفحة جديدة 📷</a>
+
+        <div class="marquee-banner">
+            <div class="marquee-text">I LOVE YOU FATI FLOR 💐🥰❤️</div>
+        </div>
+
+        <div class="audio-caption">يمكنك سماع هذا المقطع الصوتي؟ 🎵</div>
+
+        <div class="audio-frame">
+            <audio controls>
+                <source src="https://www.dropbox.com/scl/fi/p913dpp7geqyp9477hzf6/DQZJsrPjF25-MP3.mp3?raw=1&rlkey=sr9cwuhqiusni5q3ec8669h8x&st=0lcj95p4" type="audio/mp3">
+                متصفحك لا يدعم تشغيل الصوت.
+            </audio>
+        </div>
+    </div>
+</body>
+</html>
